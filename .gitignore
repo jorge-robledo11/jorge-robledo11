@@ -43,4 +43,3 @@ Thumbs.db
 
 *.xml
 .ignore
-!/.github/opencomit.env

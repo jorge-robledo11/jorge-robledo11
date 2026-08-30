@@ -9,7 +9,6 @@
 
 # Keep the files that explain how the repository is built and validated.
 !/.gitignore
-!/.opencommitignore
 !/.repomixignore
 !/.pre-commit-config.yaml
 !/.python-version

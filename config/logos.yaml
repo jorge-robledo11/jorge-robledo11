@@ -278,9 +278,9 @@ logos:
     badge:
       enabled: true
 
-  opencommit:
-    name: OpenCommit
-    file: opencommit.svg
+  aicommits:
+    name: AI Commits
+    file: aicommits.svg
     source_type: manual
     badge:
       enabled: true
